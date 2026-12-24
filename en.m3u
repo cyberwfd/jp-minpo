@@ -24,7 +24,7 @@ https://tvsen6.aynaott.com/cnn/index.m3u8
 #EXTINF:-1 tvg-name="CNN International" group-title="美国新闻",CNN International
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1 tvg-name="Fox News" group-title="美国新闻",Fox News
-https://tvsen6.aynaott.com/foxnews/index.m3u8
+https://p14.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-name="Bloomberg" group-title="美国新闻",Bloomberg
 http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 #EXTINF:-1 tvg-name="HLN" group-title="美国新闻",HLN
